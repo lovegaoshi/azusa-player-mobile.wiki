@@ -2,10 +2,12 @@ JSON (old): playlist is stored as a JSON.stringify into a SQLite backed key-valu
 
 SQL (new): playlist is stored as a slightly larger JSON.stringify, playlist.songList is a list of song indices where is hydrated via an inner join statement.
 
-| Operation | JSON (ms) | SQL, emulator (ms) | SQL, S21 (ms)| 
-| - | - | - | - |
-|hydrate 5k song playlist (daily operation/goToPlaylist)| |3527|150|
-|restore player data, ~50k song total (NoxSync)||||
+turns out innerjoin is SIGNIFICANTLY SLOWER than 
+
+| Operation | JSON, dev (ms) | SQL, emulator, dev (ms) | SQL, S21, dev (ms)|SQL, S21, prod (ms)| 
+| - | - | - | - | - |
+|hydrate 5895 song playlist (daily operation/goToPlaylist)| 150|3527||noticeable delay, breaks dev options|
+|restore player data, ~50k song total (NoxSync)|||||
 
 
 APMMigration performance:
