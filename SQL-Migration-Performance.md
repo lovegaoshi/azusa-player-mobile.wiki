@@ -4,7 +4,7 @@ SQL (new): playlist is stored as a slightly larger JSON.stringify, playlist.song
 
 | Operation | JSON (ms) | SQL, emulator (ms) | SQL, S21 (ms)| 
 | - | - | - | - |
-|hydrate 5k song playlist (daily operation/goToPlaylist)| | |  |
+|hydrate 5k song playlist (daily operation/goToPlaylist)| |3527|150|
 |restore player data, ~50k song total (NoxSync)||||
 
 
