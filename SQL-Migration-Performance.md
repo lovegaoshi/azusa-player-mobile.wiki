@@ -2,7 +2,7 @@ JSON (old): playlist is stored as a JSON.stringify into a SQLite backed key-valu
 
 SQL (new): playlist is stored as a slightly larger JSON.stringify, playlist.songList is a list of song indices where is hydrated via an inner join statement.
 
-turns out innerjoin is SIGNIFICANTLY SLOWER than 
+turns out innerjoin is SIGNIFICANTLY SLOWER than JSON.parse so this project is scraped
 
 | Operation | JSON, dev (ms) | SQL, emulator, dev (ms) | SQL, S21, dev (ms)|SQL, S21, prod (ms)| 
 | - | - | - | - | - |
