@@ -12,5 +12,5 @@ build command are from github actions
 |android release | ghactions (4C4T windows)
 |android release | ghactions (3C3T Apple M1)| 36:29
 |android release | 2019MBP (6T12T 9750H)
-|android release | 6C12T 10750H
-|android release | 6C12T 5600X
+|android release | WinPC (6C12T 10750H)
+|android release | WinPC (6C12T 5600X)
