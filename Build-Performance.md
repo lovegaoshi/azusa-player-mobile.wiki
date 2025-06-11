@@ -8,9 +8,15 @@ build command are from github actions
 |iOS release| 2018 Mini (6C12T 8700B) | 
 |iOS release| 2018 Mini (6C6T 8500B) | 
 |iOS release| 2014 Mini (2C4T 4260U) |
-|android release | ghactions (4C4T ubuntu) | 18:51
-|android release | ghactions (4C4T windows)
-|android release | ghactions (3C3T Apple M1)| 36:29
-|android release | 2019MBP (6T12T 9750H)
-|android release | WinPC (6C12T 10750H)
-|android release | WinPC (6C12T 5600X)
+|android release (old) | ghactions (4C4T ubuntu) | 18:51
+|android release (old) | ghactions (4C4T windows)
+|android release (old) | ghactions (3C3T Apple M1)| 36:29
+|android release (old) | 2019MBP (6T12T 9750H)
+|android release (old) | WinPC (6C12T 10750H)
+|android release (old) | WinPC (6C12T 5600X)
+|android release (new) | ghactions (4C4T ubuntu) | 34:44
+|android release (new) | ghactions (4C4T windows)
+|android release (new) | ghactions (3C3T Apple M1)| 39:27
+|android release (new) | 2019MBP (6T12T 9750H)
+|android release (new) | WinPC (6C12T 10750H)
+|android release (new) | WinPC (6C12T 5600X)
