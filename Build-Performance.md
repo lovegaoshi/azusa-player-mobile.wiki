@@ -7,18 +7,18 @@ build command are from github actions
 || 2019MBP (6T12T 9750H) | 22:16|
 || 2018 Mini (6C12T 8700B) | 
 || 2018 Mini (6C6T 8500B) | 
-|| 2014 Mini (2C4T 4260U) |
-|android release (old)| ghactions (4C4T ubuntu) | 18:51
+|| 2014 Mini (2C4T 4260U) |DNF|
+|android release (old)| ghactions (4C4T ubuntu) | 18:51|
 | | ghactions (4C4T windows)
 | | ghactions (3C3T Apple M1)| 36:29
 | | 2019MBP (6T12T 9750H)
 | | Ubuntu (8C16T 3700X) | 09:33
 | | WinPC (6C12T 10750H)
 | | WinPC (6C12T 5600X)
-|android release (new)| ghactions (4C4T ubuntu) | 34:44
+|android release (new)| ghactions (4C4T ubuntu) | 34:44|
 | | ghactions (4C4T windows)
-| | ghactions (3C3T Apple M1)| 39:27
+| | ghactions (3C3T Apple M1)| 39:27|
 | | 2019MBP (6T12T 9750H)
-| | Ubuntu (8C16T 3700X) | 10:44
+| | Ubuntu (8C16T 3700X) | 10:44|
 | | WinPC (6C12T 10750H)
 | | WinPC (6C12T 5600X)
