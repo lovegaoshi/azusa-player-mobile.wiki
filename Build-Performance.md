@@ -10,15 +10,26 @@ build command are from github actions
 || 2014 Mini (2C4T 4260U) |DNF|
 |android release (old)| ghactions (4C4T ubuntu) | 18:51|
 | | ghactions (4C4T windows)
-| | ghactions (3C3T Apple M1)| 36:29
+| | ghactions (3C3T Apple M1)| 36:29|
 | | 2019MBP (6T12T 9750H)
-| | Ubuntu (8C16T 3700X) | 09:33
+| | Ubuntu (8C16T 3700X) | 09:33|
 | | WinPC (6C12T 10750H)
-| | WinPC (6C12T 5600X)
+| | WinPC (6C12T 5600X)| 07:51?|
 |android release (new)| ghactions (4C4T ubuntu) | 34:44|
 | | ghactions (4C4T windows)
 | | ghactions (3C3T Apple M1)| 39:27|
 | | 2019MBP (6T12T 9750H)
 | | Ubuntu (8C16T 3700X) | 10:44|
 | | WinPC (6C12T 10750H)
-| | WinPC (6C12T 5600X)
+| | WinPC (6C12T 5600X)| 12:00|
+
+unix:
+```
+time
+```
+
+powershell:
+```
+$env:java_home=""
+Measure-Command { ./gradlew assembleRelease | Out-Default }
+```
