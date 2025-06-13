@@ -5,7 +5,7 @@ build command are from github actions
 |-|-|-|
 |iOS release| ghactions (3C3T Apple M1) | 14:02|
 || 2019MBP (6T12T 9750H) | 22:16|
-|| 2018 Mini (6C12T 8700B) | 
+|| 2018 Mini (6C12T 8700B) | 14:59|
 || 2018 Mini (6C6T 8500B) | 
 || 2014 Mini (2C4T 4260U) |DNF|
 |android release (old)| ghactions (4C4T ubuntu) | 18:51|
