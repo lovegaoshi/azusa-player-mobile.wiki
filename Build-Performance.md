@@ -5,11 +5,11 @@ SHA:
 |iOS release|2019 MBP (6C12T 9750H)||
 ||2018 Mini (6C12T 8700B)||
 ||GH runner (3C3T M1)||
-||MBA (8C8T M3)||
+||2023 MBA (8C8T M3)||
 ||||
-|android release|MBA (8C8T M3)||
-||Linux(8C16T 3700X)||
-||Win 5600X (6C12T 5600X)||
+|android release|2023 MBA (8C8T M3)||
+||Linux (8C16T 3700X)||
+||Windows (6C12T 5600X)||
 ||Linux GH Runner (4C4T)||
 
 ====================================================================================================================================
