@@ -1,3 +1,19 @@
+SHA: 
+
+| target OS | builder | time |
+|-|-|-|
+|iOS release|2019 MBP (6C12T 9750H)||
+||2018 Mini (6C12T 8700B)||
+||GH runner (3C3T M1)||
+||MBA (8C8T M3)||
+||||
+|android release|MBA (8C8T M3)||
+||Linux(8C16T 3700X)||
+||Win 5600X (6C12T 5600X)||
+||Linux GH Runner (4C4T)||
+
+====================================================================================================================================
+
 repo used around https://github.com/lovegaoshi/azusa-player-mobile/tree/8ad3c01bebbd38c4daa04fba0c7fb6b0a6dc19b8
 build command are from github actions 
 
