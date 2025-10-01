@@ -18,24 +18,26 @@ SHA: ~ 258c03512de4cb90ea3c5c752fd851d48ce47734
 |-|-|-|
 |iOS release|2019 MBP (6C12T 9750H)||
 ||2018 Mini (6C12T 8700B)||
-||ghactions (3C3T M1)|[14:25](https://github.com/lovegaoshi/azusa-player-mobile/actions/runs/18148373234/job/51654350672)|
-||ghactions (3C3T M1)|[22:21](https://github.com/lovegaoshi/azusa-player-mobile/actions/runs/18167538062/job/51713636092)|
-||ghactions (3C3T M1)|[20:44](https://github.com/lovegaoshi/azusa-player-mobile/actions/runs/18175773003/job/51741231058)|
+||ghactions (3C3T M1)|[31:05](https://github.com/lovegaoshi/azusa-player-mobile/actions/runs/18176891394/job/51744803622)|
+||ghactions (3C3T M1)|[22:26](https://github.com/lovegaoshi/azusa-player-mobile/actions/runs/18176743357/job/51744329518)|
+||ghactions (3C3T M1)|[22:11](https://github.com/lovegaoshi/azusa-player-mobile/actions/runs/18176890232/job/51744800130)|
 ||2023 MBA (8C8T M3)||
 ||||
 |android release|2023 MBA (8C8T M3)||
 ||Linux (8C16T 3700X)||
 ||Windows (6C12T 5600X)||
-||Linux ghactions (4C4T x86)||
-||Linux ghactions (4C4T x86)||
-||Linux ghactions (4C4T x86)||
-||Linux ghactions (4C4T ARM)||
-||Linux ghactions (4C4T ARM)||
-||Linux ghactions (4C4T ARM)||
+||Linux ghactions (4C4T x86)|[37:51](https://github.com/lovegaoshi/azusa-player-mobile/actions/runs/18176743357/job/51744329496)|
+||Linux ghactions (4C4T x86)|[38:28](https://github.com/lovegaoshi/azusa-player-mobile/actions/runs/18176890232/job/51744800125)|
+||Linux ghactions (4C4T x86)|[40:39](https://github.com/lovegaoshi/azusa-player-mobile/actions/runs/18176891394/job/51744803619)|
+||Linux ghactions (4C4T ARM)|DNF|
+||Linux ghactions (4C4T ARM)|DNF|
+||Linux ghactions (4C4T ARM)|DNF|
 
 github actions M1 runner has quite a variance, but 14m is quite amazing considering android gh actions takes 40m+.
 
 GH Windows wont resolve a corepack/global yarn error.
+
+GH Linux ARM does NOT have android sdk installed.
 
 GH M1 runner no longer has Android sdks.
 
