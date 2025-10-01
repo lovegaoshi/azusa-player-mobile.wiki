@@ -28,7 +28,6 @@ SHA: ~ 258c03512de4cb90ea3c5c752fd851d48ce47734
 ||Windows (6C12T 5600X)||
 ||Linux ghactions (4C4T x86)||
 ||Linux ghactions (4C4T ARM)||
-||Windows ghactions (4C4T)||
 
 ---
 
