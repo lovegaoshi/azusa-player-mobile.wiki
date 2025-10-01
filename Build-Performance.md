@@ -27,7 +27,15 @@ SHA: ~ 258c03512de4cb90ea3c5c752fd851d48ce47734
 ||Linux (8C16T 3700X)||
 ||Windows (6C12T 5600X)||
 ||Linux ghactions (4C4T x86)||
+||Linux ghactions (4C4T x86)||
+||Linux ghactions (4C4T x86)||
 ||Linux ghactions (4C4T ARM)||
+||Linux ghactions (4C4T ARM)||
+||Linux ghactions (4C4T ARM)||
+
+github actions M1 runner has quite a variance, but 14m is quite amazing considering android gh actions takes 40m+.
+GH Windows wont resolve a corepack/global yarn error.
+GH M1 runner no longer has Android sdks.
 
 ---
 
