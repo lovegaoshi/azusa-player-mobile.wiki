@@ -1,21 +1,38 @@
-SHA: 
+build command are from github actions 
+
+unix:
+```
+time
+```
+
+powershell:
+```
+$env:java_home=""
+Measure-Command { ./gradlew assembleRelease | Out-Default }
+```
+---
+
+SHA: ~ 258c03512de4cb90ea3c5c752fd851d48ce47734
 
 | target OS | builder | time |
 |-|-|-|
 |iOS release|2019 MBP (6C12T 9750H)||
 ||2018 Mini (6C12T 8700B)||
-||GH runner (3C3T M1)||
+||ghactions (3C3T M1)|[14:25](https://github.com/lovegaoshi/azusa-player-mobile/actions/runs/18148373234/job/51654350672)|
+||ghactions (3C3T M1)|[22:21](https://github.com/lovegaoshi/azusa-player-mobile/actions/runs/18167538062/job/51713636092)|
 ||2023 MBA (8C8T M3)||
 ||||
 |android release|2023 MBA (8C8T M3)||
 ||Linux (8C16T 3700X)||
 ||Windows (6C12T 5600X)||
-||Linux GH Runner (4C4T)||
+||Linux ghactions (4C4T x86)||
+||Linux ghactions (4C4T ARM)||
+||iOS ghactions (3C3T M1)||
+||Windows ghactions (4C4T)||
 
-====================================================================================================================================
+---
 
-repo used around https://github.com/lovegaoshi/azusa-player-mobile/tree/8ad3c01bebbd38c4daa04fba0c7fb6b0a6dc19b8
-build command are from github actions 
+SHA: ~ 8ad3c01bebbd38c4daa04fba0c7fb6b0a6dc19b8
 
 | target OS | builder | time |
 |-|-|-|
@@ -39,13 +56,20 @@ build command are from github actions
 | | WinPC (6C12T 10750H)
 | | WinPC (6C12T 5600X)| 12:00|
 
-unix:
-```
-time
-```
+---
 
-powershell:
-```
-$env:java_home=""
-Measure-Command { ./gradlew assembleRelease | Out-Default }
-```
+SHA: 
+
+| target OS | builder | time |
+|-|-|-|
+|iOS release|2019 MBP (6C12T 9750H)||
+||2018 Mini (6C12T 8700B)||
+||GH runner (3C3T M1)||
+||2023 MBA (8C8T M3)||
+||||
+|android release|2023 MBA (8C8T M3)||
+||Linux (8C16T 3700X)||
+||Windows (6C12T 5600X)||
+||Linux GH Runner (4C4T)||
+
+---
