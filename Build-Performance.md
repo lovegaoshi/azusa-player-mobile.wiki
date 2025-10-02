@@ -23,8 +23,8 @@ SHA: ~ 258c03512de4cb90ea3c5c752fd851d48ce47734
 ||ghactions (3C3T M1)|[22:11](https://github.com/lovegaoshi/azusa-player-mobile/actions/runs/18176890232/job/51744800130)|
 ||2023 MBA (8C8T M3)|05:42|
 ||||
-|android release|2023 MBA (8C8T M3)||
-||Linux (8C16T 3700X)||
+|android release|2023 MBA (8C8T M3)|10:35|
+||Linux (8C16T 3700X)|15:03|
 ||Windows (6C12T 5600X)|25:32|
 ||Linux ghactions (4C4T x86)|[37:51](https://github.com/lovegaoshi/azusa-player-mobile/actions/runs/18176743357/job/51744329496)|
 ||Linux ghactions (4C4T x86)|[38:28](https://github.com/lovegaoshi/azusa-player-mobile/actions/runs/18176890232/job/51744800125)|
