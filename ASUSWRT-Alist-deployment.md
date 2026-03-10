@@ -1,20 +1,20 @@
-To deploy Alist on ASUSWRT and use with APM:
+To deploy Alist on ASUSWRT and use with APM
 
 ## Environment
 
-ASUS Router (TUF5400) + external storage (installed asus-merlin)
+ASUS Router (TUF5400) + external storage (has asus-merlin installed)
 
 ## Install AList
 
-The architecture for ASUSWRT is [alist-linux-musleabi-armv7m.tar.gz](https://github.com/AlistGo/alist/releases/download/v3.57.0/alist-linux-musleabi-armv7m.tar.gz)
+The architecture for ASUSWRT is linux-armv7: [alist-linux-musleabi-armv7m.tar.gz](https://github.com/AlistGo/alist/releases/download/v3.57.0/alist-linux-musleabi-armv7m.tar.gz)
 
 ## domain
 
-freedns.afraid.org is suffice
+freedns.afraid.org would suffice; other providers with auto SSL validation would be easier
 
 ## HTTPS
 
-first install nginx on router;
+first install nginx on router
 
 then ensure the public ip port is open (for spectrum ALL is open by default)
 
@@ -29,6 +29,8 @@ ensure ports are open to external clients
 use acme.sh --server letsencrypt -nginx 
 
 add acme.sh cronjob to ASUSWRT /jffs/scripts/post-mount
+
+set the fullchain key as SSL cert in nginx, not the site one
 
 ## AList settings
 
