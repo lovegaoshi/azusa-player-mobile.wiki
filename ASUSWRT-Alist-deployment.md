@@ -24,7 +24,7 @@ listen to 80 (and 443 later) in nginx; restart
 
 then use port forwarding to forward 80 and 443 to internal 80/443
 
-ensure ports are open to external clients
+ensure ports are open to external clients (if they cant be opened try turning OFF the firewall)
 
 use acme.sh --server letsencrypt -nginx 
 
