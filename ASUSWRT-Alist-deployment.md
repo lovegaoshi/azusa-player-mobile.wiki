@@ -26,7 +26,7 @@ then use port forwarding to forward 80 and 443 to internal 80/443
 
 ensure ports are open to external clients (if they cant be opened try turning OFF the firewall)
 
-use acme.sh --server letsencrypt -nginx 
+use 'acme.sh --server letsencrypt  --issue --nginx -d {site} --certhome {somehome}'
 
 add acme.sh cronjob to ASUSWRT /jffs/scripts/post-mount
 
