@@ -26,7 +26,9 @@ then use port forwarding to forward 80 and 443 to internal 80/443
 
 ensure ports are open to external clients (if they cant be opened try turning OFF the firewall)
 
-use 'acme.sh --server letsencrypt  --issue --nginx -d {site} --certhome {somehome}'
+use 'acme.sh --server letsencrypt  --issue --nginx -d {site} --certhome {somehome}' 
+
+note here ASUSWRT's NVRAM resets on reboot so --certhome is needed to write the certs to /mnt instead of /root
 
 add acme.sh cronjob to ASUSWRT /jffs/scripts/post-mount
 
@@ -37,6 +39,8 @@ set the fullchain key as SSL cert in nginx, not the site one
 enable guest access
 
 enable password via settings -> meta -> password
+
+site (sub-URL) can be set in alist/data/config.json's site field and nginx 
 
 ## APM settings
 
