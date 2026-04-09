@@ -1,0 +1,1 @@
+the problem is gliNET's docker networking wont connect to the internet without network=host AND glinet already uses nginx. The best path forward is run alist on gliNET tmux then expose the alist port in a docker; gliNET port forward 80 and 443 from docker; docker nginx rev proxy 80 to acme.sh and 443 to alist.
